@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/Elyisus17/file-explorer-manager-releases/releases/download/v0.6.0/FileExplorerManager-0.6.0.exe",
-  "sha256": "1a84563d681af95183dea40c2b0780cf4c5096fffdb7002ef1f4f8d623c92fa7",
-  "notes": "Añade la versión instalable (FileExplorerManager-Setup: instala en la carpeta de usuario, crea acceso en el menú Inicio y desinstalador; el actualizador sigue funcionando igual), comprimir a ZIP desde el menú contextual o Archivo (sin sobrescribir, con avance y cancelación), expulsar unidades USB y discos extraíbles desde Este equipo, ordenar la lista (menú Vista, «Ordenar por»: nombre, fecha, tamaño o tipo, ascendente o descendente, se recuerda) y una casilla en Configuración para quitar el aviso al ocultar en la bandeja. Sin probar aún en Windows real con NVDA (compilado y revisado en código)."
+  "version": "0.7.4",
+  "url": "https://github.com/Elyisus17/file-explorer-manager-releases/releases/download/v0.7.4/FileExplorerManager-0.7.4.exe",
+  "sha256": "60a07690b78432ef7dc887af4b8577a7d04cae0aeaf5b0c8d662df77635bda74",
+  "notes": "Añade comprimir a 7z (con el motor oficial de 7-Zip, incrustado en el programa), montar imágenes ISO desde el menú contextual y pegar respetando el corte hecho en el Explorador de Windows. Probada en Windows real con NVDA."
 }
