@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/Elyisus17/file-explorer-manager-releases/releases/download/v0.5.0/file-explorer-manager-0.5.0-win-x64.zip",
-  "sha256": "73415191bc6c9d733bf6c80a51c655562a7f2c98ef3282d4fabf3ef0580b2bf0",
-  "notes": "Añade el extractor integrado de archivos ZIP, RAR y 7z: selecciona el archivo, Mayús+F10 y «Extraer archivo comprimido...» (letra X), o el menú Archivo. Elige carpeta de destino y, solo si hace falta, contraseña; Escape cancela y F6 dice el avance. Nunca sobrescribe (añade «(2)»), no escribe fuera de la carpeta elegida, omite enlaces y archivos especiales, comprueba sumas de verificación y nunca ejecuta nada del contenido. No soportado: RAR5 cifrado con checksum BLAKE2, volúmenes múltiples ni comprimir. Probado en Linux; en Windows con NVDA el usuario informó que funciona bien (prueba informal)."
+  "version": "0.6.0",
+  "url": "https://github.com/Elyisus17/file-explorer-manager-releases/releases/download/v0.6.0/file-explorer-manager-0.6.0-win-x64.zip",
+  "sha256": "9e36991d118073bd9d102cc94735fc51953b2adf9c85ba4438c3e0498b3d4ef3",
+  "notes": "Añade la versión instalable (FileExplorerManager-Setup: instala en la carpeta de usuario, crea acceso en el menú Inicio y desinstalador; el actualizador sigue funcionando igual), comprimir a ZIP desde el menú contextual o Archivo (sin sobrescribir, con avance y cancelación), expulsar unidades USB y discos extraíbles desde Este equipo, ordenar la lista (menú Vista, «Ordenar por»: nombre, fecha, tamaño o tipo, ascendente o descendente, se recuerda) y una casilla en Configuración para quitar el aviso al ocultar en la bandeja. Sin probar aún en Windows real con NVDA (compilado y revisado en código)."
 }
