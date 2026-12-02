@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "url": "https://github.com/Elyisus17/file-explorer-manager-releases/releases/download/v0.7.0/FileExplorerManager-0.7.0.exe",
-  "sha256": "370e1a91b96e2a466fa3844a659e1cf1baa4428e1ad89c8e98547d2ec67ccf12",
-  "notes": "Añade comprimir a 7z (ZIP o 7z en la ventana de compresión; 7z usa 7za.exe oficial de 7-zip.org embebido), montaje de imágenes ISO sin abrir el Explorador de Windows (se abren en una pestaña de la app; Enter o «Montar imagen ISO»), un panel de carpetas con el árbol completo a la izquierda (Mayús+Tab para llegar, se activa o desactiva en Configuración) y que pegar respete el corte hecho en el Explorador de Windows (los archivos cortados fuera ahora se mueven al pegar). Sin probar aún en Windows real con NVDA (compilado y revisado en código)."
+  "version": "0.6.0",
+  "url": "https://github.com/Elyisus17/file-explorer-manager-releases/releases/download/v0.6.0/FileExplorerManager-0.6.0.exe",
+  "sha256": "1a84563d681af95183dea40c2b0780cf4c5096fffdb7002ef1f4f8d623c92fa7",
+  "notes": "Añade la versión instalable (FileExplorerManager-Setup: instala en la carpeta de usuario, crea acceso en el menú Inicio y desinstalador; el actualizador sigue funcionando igual), comprimir a ZIP desde el menú contextual o Archivo (sin sobrescribir, con avance y cancelación), expulsar unidades USB y discos extraíbles desde Este equipo, ordenar la lista (menú Vista, «Ordenar por»: nombre, fecha, tamaño o tipo, ascendente o descendente, se recuerda) y una casilla en Configuración para quitar el aviso al ocultar en la bandeja. Sin probar aún en Windows real con NVDA (compilado y revisado en código)."
 }
